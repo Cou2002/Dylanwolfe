@@ -1,0 +1,283 @@
+:root{
+    --ant-primary-color: rgba(18, 18, 18);
+    --ant-info-color: #FFFFFF;
+    --bg-color: #121212;
+    --padding: 24px 0;
+    --border-bottom: 1px solid grey;
+}
+
+body{
+    margin: 0;
+    font-family:  sans-serif;
+    color: var(--ant-info-color);
+}
+
+*{
+    box-sizing: border-box;
+    color: var(--ant-info-color);
+}
+
+
+.detail-layout__background{
+  position: fixed;
+  left: 0;
+  top: 0;
+  object-fit: cover;
+  vertical-align: middle;
+  width: 100%;
+  filter: blur(108px);
+  opacity: .8;
+  object-position: top;
+  background-color: #121212;
+}
+
+/*
+.detail-layout--talent-profile, .ant-layout{
+    color: var(--ant-info-color);
+    background-color: var(--bg-color);
+}
+*/
+
+.detail-layout__content {
+    margin: 80px auto 80px auto;
+  /*  margin-left: auto;
+    margin-right: auto; */
+    padding: 28px 74px 32px;
+    max-width: 740px;
+    border-radius: 12px;
+    overflow-x: hidden;
+    position: relative;
+    background-color: var(--bg-color);
+    z-index: 1;
+}
+
+.talent-detail{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 0;
+}
+
+/*talent-detail__header*/
+.talent-detail__header{
+    display: flex;
+    justify-content: center;
+}
+
+/*profile name*/
+.profile-name{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+/*social-media-links*/
+.social-media-links{
+    display: flex;
+    justify-content: center;
+}
+
+.social-media-links > div a{
+    border: soli;
+    display: block;
+    padding: 0 16px;
+    font-size: clamp(0.7rem, 3.5vw, 2rem);
+    margin: 25px 0 0;
+    color: white;
+}
+
+
+
+/*wrapper*/
+.wrapper{
+    list-style-type:none;
+    padding: 0;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: scroll;
+    scrollbar-width: none;
+    justify-content: flex-start;
+}
+
+
+.wrapper li a{
+    text-decoration: none;
+    display: block;
+    padding: 0 16.6px;
+    text-wrap: nowrap;
+    font-size: 1.25rem;
+}
+
+/*Image skeleton */
+.image-skeleton{
+    width: 466px;
+    height: auto;
+}
+
+.image-skeleton img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+
+/*memory Down*/
+.memory-down--text{ display: flex; padding: 0px 0px 20px;}
+
+.memory-down--text > span{
+  font-size: 28px;
+  font-weight: bold;
+  padding: 0px 24px 0px 0px;
+}
+
+.spotify-music-more{
+    display: flex;
+    justify-content: space-around;
+}
+
+.spotify-music-more > a{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.memory-down{
+    border-bottom: 1px solid grey;
+    padding: var(--padding);
+}
+
+.memory-down__content{
+    border: soli;
+    height: 200px;
+}
+
+/*official music video*/
+.official-music-video{
+    padding: var(--padding);
+    border: soli;
+    border-bottom: var(--border-bottom);
+}
+
+.official-music-video--text{
+    padding: 0px 0px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.stuck-in-settle > img{
+    object-fit: cover;
+    height: 100% !important;
+    width: inherit;
+    border-radius: 10px;
+}
+
+.stuck-in-settle{
+  position: relative;
+  border: 3px ;
+  height: 280px !important; 
+  width: 500px !important;
+}
+
+.overlay-stuck-in-settle{
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+}
+
+.official-music-video--text > span:nth-child(odd){
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.official-music-video__content{
+    display: flex;
+    flex-direction: row;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.official-music-video iframe{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* merch*/
+.merch{
+    border: soli;
+    border-bottom: var(--border-bottom);
+    padding: var(--padding);
+}
+
+.merch__content > div img{
+    border-radius: 10px;
+}
+
+.merch__content > div span{
+    font-size: 16px;
+    margin: 10px 0px 0px;
+    display: block;
+}
+
+.merch__content > div div{
+    margin: 16px 0px 0px;
+}
+
+.merch__content{
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.merch-text__container{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 0px 20px;
+}
+
+.merch__content > *{
+    margin-right: 25px;
+}
+
+.merch-text{
+    font-size: 28px;
+    font-weight: bold;
+    padding: 0px 24px 0px 0px;
+}
+
+/*media screen 480px*/
+@media screen and (max-width: 480px){
+    .detail-layout__content{
+        padding: 0;
+        border-radius: 0;
+        margin: 0;
+    }
+    
+    .image-skeleton img{
+        border-radius: 0;
+    }
+}
+
+/* Music*/
+.music-down{
+    padding: var(--padding);
+    border-bottom: var(--border-bottom);
+}
+.music__content{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.coming-down{
+    border: soli;
+    min-width: 901.74px;
+}
+
+/*footer container*/
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 24px 0;
+}
